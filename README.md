@@ -2,6 +2,8 @@
 
 **给 Vnite 的「游戏详情」加一个原生「人物」标签页 —— 角色卡片墙、全套档案、立绘大图，头像落本地，随时可改可删。**
 
+**更新日志请在发布页查看，这里可能不会即时更新
+
 ![version](https://img.shields.io/badge/version-1.2.0-blue)
 ![platform](https://img.shields.io/badge/platform-Windows%20%7C%20Vnite%204.x-lightgrey)
 ![license](https://img.shields.io/badge/license-GPL--3.0--only-green)
